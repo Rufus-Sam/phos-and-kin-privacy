@@ -57,7 +57,7 @@ A Memory Book turns cards you choose into one short video, each card with its ow
 Phos & Kin **Extra** and premium festival packs are sold through **Google Play**:
 
 - Extra **Monthly** and **Yearly** are subscriptions that renew until you cancel them in Google Play (Payments & subscriptions).
-- Extra **3 Years** and **Lifetime**, and each festival pack, are one-time purchases that never renew.
+- Extra **3 Years** and each festival pack are one-time purchases that never renew.
 
 Google handles the payment, and we never see your card, UPI or bank details. The app asks Google Play which packs and plans your Google account has bought, when a plan started and whether a subscription still renews, so they unlock on your phone, end on time, and are restored on a new phone. It keeps a copy of this on your phone only. We don't receive your name, email or payment details. Google handles purchases under the [Google Privacy Policy](https://policies.google.com/privacy) and the Google Play Terms of Service.
 
