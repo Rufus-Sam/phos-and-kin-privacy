@@ -5,7 +5,7 @@ title: Phos & Kin — Privacy Policy
 
 # Phos & Kin Privacy Policy
 
-**Effective date:** September 26, 2026 · **Last updated:** November 25, 2026
+**Effective date:** September 26, 2026 · **Last updated:** November 27, 2026
 
 Phos & Kin ("the app") is made by Small Light Studios ("we", "us"). This policy explains how the app handles your information. The short version: **we don't collect your personal information. Everything you make stays on your phone. The only exceptions are an ad you choose to watch, which Google shows, and an email you choose to send us.**
 
@@ -79,13 +79,9 @@ If you tap **Import from Contacts or Calendar** in Occasions, the app asks for p
 
 **Add to calendar** works the other way and needs no permission: the app opens your calendar app with the occasion filled in for you to save, or makes a calendar file (.ics) with your occasions that you send to the calendar app you choose. Nothing is added to your calendar unless you save it there, and the app doesn't read your calendar to do this.
 
-## Voice commands and assistants (Extra)
+## Assistants (Extra)
 
-With Phos & Kin Extra you can use Phos & Kin through your phone's assistant, such as Google Assistant or Gemini: for example to hear today's quote, save it, add a birthday or switch a festival theme. Your words are handled by the assistant you use, under its own privacy policy; Phos & Kin only receives the command. When you ask an assistant to use Phos & Kin, the app gives that assistant only what the request needs, such as a quote, the names and dates of your saved occasions or your Things to Do when you ask about them, or whether you have Extra. This happens on your device, only when you ask, and Phos & Kin itself still sends nothing to us or to any server.
-
-## Talk to Phos & Kin (Extra)
-
-If you turn on **Talk to Phos & Kin** (Voice commands), the app asks for the microphone, only then. While Phos & Kin is open on your screen, it listens for the name you gave your assistant (for example "Hey Phos"), and after you tap the mic button it listens for one command. It never listens while the app is closed. What you say is turned into text by your phone's own speech recognition service (on the phone where your phone supports it, otherwise through that service, usually Google's, under its privacy policy). Phos & Kin uses the text only to carry out the command and doesn't keep or send it anywhere. Turn it off at any time in Voice commands, or remove the microphone permission in your phone's settings.
+With Phos & Kin Extra, on phones that support it, an assistant on your device such as Gemini can use Phos & Kin when you ask it to: for example to get today's quote, save it, add a birthday or switch a festival theme. Your request is handled by the assistant you use, under its own privacy policy. The app gives that assistant only what the request needs, such as a quote, the names and dates of your saved occasions or your Things to Do when you ask about them, or whether you have Extra. This happens on your device, only when you ask, and Phos & Kin itself still sends nothing to us or to any server. Phos & Kin doesn't listen to you: it has no voice commands and uses the microphone only for voice notes.
 
 ## Read Aloud
 
