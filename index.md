@@ -11,11 +11,11 @@ Phos & Kin ("the app") is made by Small Light Studios ("we", "us"). This policy 
 
 ## What the app collects
 
-We collect nothing. The app:
+We (Small Light Studios) collect nothing about you. The app:
 
 - has **no account** or sign-up
 - works **offline**. It only goes online for the small requests described below (a language download, the festival date check and Memory Book music), and sends nothing about you in any of them. Purchases, updates and ads go through Google (see those sections)
-- contains **no analytics or tracking** tools
+- contains **no analytics** tools. The only tracking is by Google's ad service, and only when you choose to watch an ad (see Ads)
 - shows **no ads unless you choose to watch one** (see Ads)
 - does **not** sell or share any data, because we never have any
 
